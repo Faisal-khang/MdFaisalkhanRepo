@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact Me</title>
+  <link rel="stylesheet" href="contact.css" />
+</head>
+<body>
+  <div class="contact-container">
+    <div class="contact-info">
+      <h3>Md Faisal Khan</h3>
+      <p>Web Developer & Designer from Sitamarhi, Bihar</p>
+      <p>Email: <a href="mailto:fk4803264@gmail.com">fk4803264@gmail.com</a></p>
+      <p>Phone: <a href="tel:+917004207798">+91 70042 07798</a></p>
+      <p class="intro-line">Let's create something amazing together. Reach out for projects, collaborations, or just to say hello!</p>
+    </div>
+
+    <form id="contactForm">
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" placeholder="Your full name" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="your.email@example.com" required />
+
+      <label for="subject">Subject</label>
+      <input type="text" id="subject" name="subject" placeholder="Subject of your message" />
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="Write your message here..." required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="responseMessage" class="response-message"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

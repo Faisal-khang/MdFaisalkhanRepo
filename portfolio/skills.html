@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Skills — MD Faisal Khan</title>
+
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="skills.css">
+</head>
+<body>
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="inner">
+      <a class="logo" href="index.html">MD Faisal Khan</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="skills.html" class="active">Skills</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="certificates.html">Certificates</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Page title / intro -->
+    <section class="page-hero">
+      <h1>Skills</h1>
+      <p class="lead">A concise, readable overview of my technical strengths — languages, ML, databases, tools & libraries.</p>
+    </section>
+
+    <!-- Skills layout: left profile + right skill lists -->
+    <section class="skills-grid">
+      <!-- LEFT: profile & short objective -->
+      <aside class="profile-column">
+        <img src="PHOTO.jpg" alt="MD Faisal Khan" class="profile-pic">
+        <h2 class="name">MD Faisal Khan</h2>
+        <p class="role">Full-Stack / ML Enthusiast</p>
+
+        <div class="objective">
+          <h3>Objective</h3>
+          <p>To build reliable, user-friendly applications and data solutions. I enjoy bridging ML models with production systems and writing clean, maintainable code.</p>
+        </div>
+      </aside>
+
+      <!-- RIGHT: skill categories (no boxed cards) -->
+      <section class="skills-column">
+        <!-- Category: Programming Languages -->
+        <div class="skill-group">
+          <h3>Programming Languages</h3>
+          <div class="chips">
+            <span class="chip">Python</span>
+            <span class="chip">C</span>
+            <span class="chip">C++</span>
+            <span class="chip">Java (Basic)</span>
+          </div>
+
+          <div class="progress-list">
+            <div class="progress-row">
+              <div class="progress-label">Python</div>
+              <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+                <div class="skill-bar-inner" data-percent="90"></div>
+              </div>
+            </div>
+
+            <div class="progress-row">
+              <div class="progress-label">C / C++</div>
+              <div class="progress-bar"><div class="skill-bar-inner" data-percent="70"></div></div>
+            </div>
+
+            <div class="progress-row">
+              <div class="progress-label">Java (Basic)</div>
+              <div class="progress-bar"><div class="skill-bar-inner" data-percent="50"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: Machine Learning -->
+        <div class="skill-group">
+          <h3>Machine Learning</h3>
+          <p class="desc">Supervised & unsupervised learning, model training & evaluation, feature engineering, basic deep learning.</p>
+          <div class="chips">
+            <span class="chip">Regression</span>
+            <span class="chip">Classification</span>
+            <span class="chip">Clustering</span>
+            <span class="chip">Feature Engineering</span>
+            <span class="chip">Model Evaluation</span>
+          </div>
+          <div class="progress-list">
+            <div class="progress-row">
+              <div class="progress-label">ML Fundamentals</div>
+              <div class="progress-bar"><div class="skill-bar-inner" data-percent="80"></div></div>
+            </div>
+            <div class="progress-row">
+              <div class="progress-label">Deep Learning (basic)</div>
+              <div class="progress-bar"><div class="skill-bar-inner" data-percent="45"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: Databases & Cloud -->
+        <div class="skill-group">
+          <h3>Databases & Cloud</h3>
+          <div class="chips">
+            <span class="chip">MySQL</span>
+            <span class="chip">MongoDB</span>
+            <span class="chip">Firebase</span>
+            <span class="chip">AWS (Basic)</span>
+          </div>
+          <div class="progress-list">
+            <div class="progress-row">
+              <div class="progress-label">Relational DBs</div>
+              <div class="progress-bar"><div class="skill-bar-inner" data-percent="75"></div></div>
+            </div>
+            <div class="progress-row">
+              <div class="progress-label">NoSQL</div>
+              <div class="progress-bar"><div class="skill-bar-inner" data-percent="65"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category: Tools & Technologies -->
+        <div class="skill-group">
+          <h3>Tools & Technologies</h3>
+          <div class="chips">
+            <span class="chip">Git & GitHub</span>
+            <span class="chip">VS Code</span>
+            <span class="chip">Jupyter</span>
+            <span class="chip">Docker (Basic)</span>
+            <span class="chip">Linux</span>
+          </div>
+        </div>
+
+        <!-- Category: Libraries & Frameworks -->
+        <div class="skill-group">
+          <h3>Libraries & Frameworks</h3>
+          <div class="chips">
+            <span class="chip">NumPy</span>
+            <span class="chip">Pandas</span>
+            <span class="chip">Matplotlib</span>
+            <span class="chip">Scikit-learn</span>
+            <span class="chip">TensorFlow (Basic)</span>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <small>© <span id="year"></span> MD Faisal Khan— Built with ❤️</small>
+    </div>
+  </footer>
+
+  <script src="skills.js"></script>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Project Showcase</title>
+  <link rel="stylesheet" href="project.css"/>
+</head>
+<body>
+  <header>
+    <h1>My Project Showcase</h1>
+  </header>
+
+  <main>
+    <!-- Project Information -->
+    <section class="project-info">
+      <h2 id="project-title">ATM Fingerprint System</h2>
+      <p id="project-description">
+        A secure ATM system where users authenticate using fingerprints instead of PIN or ID.
+      </p>
+    </section>
+
+    <!-- Project Files -->
+    <section class="project-files">
+      <h3>Code Files</h3>
+      <ul id="file-list">
+        <li><a href="files/main.py" target="_blank">main.py</a></li>
+        <li><a href="files/database.sql" target="_blank">database.sql</a></li>
+      </ul>
+    </section>
+
+    <!-- Video Section -->
+    <section class="project-video">
+      <h3>Project Demo Video</h3>
+      <video controls>
+        <source src="videos/demo.mp4" type="video/mp4"/>
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <!-- Admin Controls (Hidden for Visitors) -->
+    <section id="admin-panel" class="hidden">
+      <h3>Admin Controls</h3>
+      <button onclick="uploadFile()">Upload New File</button>
+      <button onclick="uploadVideo()">Upload New Video</button>
+    </section>
+  </main>
+
+  <script src="project.js"></script>
+</body>
+</html>
